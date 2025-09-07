@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPay clone Mobile App</title>
+    <link rel="stylesheet" href="/opay-clone.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div class="page active" id="login-page">
+        <div class="login-page">
+            <div class="logo">
+                <div class="logo-icon">O</div>
+                Pay
+            </div>
+            
+            <div class="profile-circle">🐭</div>
+            <div class="username">Brazy(904****264)</div>
+            
+            <input type="text" class="password-input" placeholder="Enter 6-digit Password" id="passwordInput" maxlength="6">
+            <div class="error-message" id="errorMessage"></div>
+            
+            <a href="#" class="forgot-link">Forgot...ssword?</a>
+            
+            <button class="login-btn" id="loginBtn" disabled>Log in</button>
+            
+            <a href="#" class="switch-account">Switch Account</a>
+            
+            <div class="licensing">
+                🛡️ Licensed by the CBN and insured by the NDIC
+            </div>
+        </div>
+    </div>
+
+    <!-- Home Page -->
+    <div class="page" id="home-page">
+        <div class="header">
+            <div class="user-info">
+                <div class="user-avatar">🐭</div>
+                <div>
+                    <div>Hi, Brazy</div>
+                    <div class="tier-badge">Tier 3</div>
+                </div>
+            </div>
+            <div class="header-actions">
+                <span>🎯</span>
+            </div>
+        </div>
+
+        <!-- <div class="balance-card">
+            <div>Total Balance 👁️</div>
+            <div class="balance-amount">₦10,976,712.98</div>
+            <div class="balance-subtitle">Interest Credited Today +₦0.00</div>
+            <div class="security-badge">🛡️</div>
+        </div> -->
+
+        <!-- <div class="safety-tip">
+            <span>⚠️</span>
+            <div class="tip-content">
+                <div class="tip-title">2 Safety Tips</div>
+                <div>Make your account more secure.</div>
+            </div>
+            <button class="view-btn">View</button>
+        </div> -->
+
+        <div class="balance-card" style="background: #00d4aa; margin-bottom: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                <span>✅ Available Balance 👁️</span>
+                <span>Transaction History ></span>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div class="balance-amount">₦20,050.66 ></div>
+                <button style="background: rgba(0,0,0,0.2); color: white; border: none; padding: 8px 16px; border-radius: 20px;">+ Add Money</button>
+            </div>
+        </div>
+
+        <div style="padding: 0 20px; margin-bottom: 20px;">
+            <div style="background: #2a2a2a; border-radius: 12px; padding: 15px; margin-bottom: 10px; display: flex; align-items: center; gap: 15px;">
+                <div style="background: #404040; border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">↑</div>
+                <div style="flex: 1;">
+                    <div>Transfer to REKIYAT SEMO GA... -₦1,650.00</div>
+                    <div style="font-size: 12px; opacity: 0.7;">Sep 6th, 2:50:15 PM</div>
+                </div>
+                <div style="color: #00d4aa;">Successful</div>
+            </div>
+            <div style="background: #2a2a2a; border-radius: 12px; padding: 15px; display: flex; align-items: center; gap: 15px;">
+                <div style="background: #404040; border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">↑</div>
+                <div style="flex: 1;">
+                    <div>Transfer to FATIHA FEYIKEMI AD... -₦100.00</div>
+                    <div style="font-size: 12px; opacity: 0.7;">Sep 6th, 9:17:18 AM</div>
+                </div>
+                <div style="color: #00d4aa;">Successful</div>
+            </div>
+        </div>
+
+        <div class="quick-actions">
+            <a href="#" class="action-btn">
+                <div class="action-icon">👤</div>
+                To OPay
+            </a>
+            <a href="#" class="action-btn">
+                <div class="action-icon">🏛️</div>
+                To Bank
+            </a>
+            <a href="#" class="action-btn">
+                <div class="action-icon">💸</div>
+                Withdraw
+            </a>
+        </div>
+
+        <div class="services-grid">
+            <a href="#" class="service-item">
+                <div class="service-icon">📶</div>
+                <div class="service-label">Airtime</div>
+            </a>
+            <a href="#" class="service-item">
+                <div class="service-icon">📊</div>
+                <div class="service-label">Data</div>
+            </a>
+            <a href="#" class="service-item">
+                <div class="service-icon" style="position: relative;">
+                    ⚽
+                    <span class="badge">Up to 6%</span>
+                </div>
+                <div class="service-label">Betting</div>
+            </a>
+            <a href="#" class="service-item">
+                <div class="service-icon" style="position: relative;">
+                    📺
+                    <span class="badge">Up to 10%</span>
+                </div>
+                <div class="service-label">TV</div>
+            </a>
+            <a href="#" class="service-item">
+                <div class="service-icon">🔐</div>
+                <div class="service-label">Safebox</div>
+            </a>
+            <a href="#" class="service-item">
+                <div class="service-icon">💰</div>
+                <div class="service-label">Loan</div>
+            </a>
+            <a href="#" class="service-item">
+                <div class="service-icon">₦</div>
+                <div class="service-label">Refer & Earn</div>
+            </a>
+            <a href="#" class="service-item">
+                <div class="service-icon">⋯</div>
+                <div class="service-label">More</div>
+            </a>
+        </div>
+
+        <div style="background: linear-gradient(135deg, #00d4aa, #4ade80); margin: 20px; padding: 20px; border-radius: 16px; display: flex; align-items: center; gap: 15px;">
+            <div style="flex: 1;">
+                <div style="font-weight: bold; margin-bottom: 5px;">Receive money, win up to ₦1k!</div>
+                <div style="font-size: 14px;">Win up to ₦1k bonus</div>
+                <div style="font-size: 12px; opacity: 0.8;">Receive big payments, Spin to get up to ₦1K!</div>
+            </div>
+            <div>
+                <button style="background: rgba(255,255,255,0.2); color: white; border: none; padding: 8px 16px; border-radius: 20px;">Get</button>
+            </div>
+            <div style="font-size: 24px;">🎁</div>
+        </div>
+    </div>
+
+    <!-- Rewards Page -->
+    <div class="page" id="rewards-page">
+        <div class="rewards-header">
+            <h2>Rewards</h2>
+            <span>⋯</span>
+        </div>
+
+        <div style="background: #f0f9f4; color: #1a1a1a; padding: 20px;">
+            <div class="rewards-balance">
+                <div class="reward-item">
+                    <div style="display: flex; align-items: center; gap: 5px;">
+                        <span>🪙</span>
+                        <span class="reward-amount">₦215.00</span>
+                        <span>></span>
+                    </div>
+                    <div class="reward-type">Cashback ℹ️</div>
+                </div>
+                <div class="reward-item">
+                    <div style="display: flex; align-items: center; gap: 5px;">
+                        <span>₦</span>
+                        <span class="reward-amount">0</span>
+                        <span>></span>
+                    </div>
+                    <div class="reward-type">Voucher</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="reward-categories">
+            <div class="category-card">
+                <div class="category-icon" style="background: #00d4aa; color: white;">💰</div>
+                <div>Friday Bonus</div>
+            </div>
+            <div class="category-card">
+                <div class="category-icon" style="background: #f59e0b; color: white;">😊</div>
+                <div>Refer Friends</div>
+            </div>
+            <div class="category-card">
+                <div class="category-icon" style="background: #06b6d4; color: white;">🎯</div>
+                <div>Spin & Win</div>
+            </div>
+            <div class="category-card">
+                <div class="category-icon" style="background: #eab308; color: white;">⭐</div>
+                <div>Play4aChild</div>
+            </div>
+        </div>
+
+        <div style="padding: 20px;">
+            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px;">
+                <h3>Welcome Bonus</h3>
+                <span style="background: #00d4aa; color: white; padding: 4px 12px; border-radius: 12px; font-size: 12px;">Total ₦180 Bonus</span>
+            </div>
+        </div>
+
+        <div class="bonus-section">
+            <div class="bonus-item">
+                <div class="bonus-icon">💰</div>
+                <div class="bonus-details">
+                    <div class="bonus-title">Betting payment 🪙 +20</div>
+                    <div class="bonus-desc">Fund betting account with ₦100 or more</div>
+                </div>
+                <button class="go-btn">Go</button>
+            </div>
+
+            <div class="bonus-item">
+                <div class="bonus-icon">💰</div>
+                <div class="bonus-details">
+                    <div class="bonus-title">Betting payment 🪙 +60</div>
+                    <div class="bonus-desc">Fund betting account with ₦500 or more</div>
+                </div>
+                <button class="go-btn">Go</button>
+            </div>
+
+            <div class="bonus-item">
+                <div class="bonus-icon">💰</div>
+                <div class="bonus-details">
+                    <div class="bonus-title">Betting payment 🪙 +100</div>
+                    <div class="bonus-desc">Fund betting account with ₦1,000 or more</div>
+                </div>
+                <button class="go-btn">Go</button>
+            </div>
+
+            <h3 style="margin: 30px 0 20px;">Daily Bonus</h3>
+
+            <div class="bonus-item">
+                <div class="bonus-icon">📱</div>
+                <div class="bonus-details">
+                    <div class="bonus-title">Glo Airtime 🪙 +Up to 6%</div>
+                    <div class="bonus-desc">Buy Airtime and get up to 6% Cashback</div>
+                </div>
+                <button class="go-btn">Go</button>
+            </div>
+
+            <div class="bonus-item">
+                <div class="bonus-icon">📱</div>
+                <div class="bonus-details">
+                    <div class="bonus-title">9 Mobile Airtime 🪙 +Up to 5%</div>
+                    <div class="bonus-desc">Buy Airtime and get up to 5% Cashback</div>
+                </div>
+                <button class="go-btn">Go</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Finance Page -->
+    <div class="page" id="finance-page">
+        <div class="finance-header">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <h2>Finance</h2>
+                <span>from BlueRidge Microfinance Bank</span>
+            </div>
+            
+            <div style="background: linear-gradient(135deg, #f59e0b, #d97706); padding: 20px; border-radius: 12px; position: relative; overflow: hidden;">
+                <div style="position: absolute; top: 10px; right: 15px; background: #00d4aa; color: white; padding: 4px 8px; border-radius: 12px; font-size: 10px;">Fixed</div>
+                <div>Start with as little as ₦1,000</div>
+                <div style="font-weight: bold; margin: 10px 0;">Fixed Savings from 7-1000 days 💰</div>
+                <div style="margin-bottom: 15px;">Up to 15% p.a.</div>
+                <button style="background: #00d4aa; color: white; border: none; padding: 10px 20px; border-radius: 20px;">Save Now</button>
+                <div style="position: absolute; right: 20px; bottom: 20px; font-size: 40px;">₦↗</div>
+            </div>
+        </div>
+
+        <div style="padding: 0 20px;">
+            <div style="display: flex; justify-content: center; gap: 40px; margin-bottom: 30px; border-bottom: 1px solid #404040;">
+                <button style="background: none; border: none; color: white; padding: 15px 0; border-bottom: 2px solid #00d4aa;">Savings</button>
+                <button style="background: none; border: none; color: #888; padding: 15px 0; position: relative;">
+                    Loan
+                    <span style="background: #ef4444; color: white; font-size: 8px; padding: 2px 6px; border-radius: 8px; position: absolute; top: 5px; right: -15px;">Hot</span>
+                </button>
+                <button style="background: none; border: none; color: #888; padding: 15px 0;">⬡</button>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; margin-bottom: 30px;">
+                <div>
+                    <div style="opacity: 0.7; margin-bottom: 5px;">Total Balance 👁️</div>
+                    <div style="font-size: 32px; font-weight: bold;">₦20,218.98</div>
+                </div>
+                <div style="text-align: right;">
+                    <div style="opacity: 0.7; margin-bottom: 5px;">Total interest</div>
+                    <div style="font-size: 32px; font-weight: bold; color: #00d4aa;">₦0.45</div>
+                </div>
+            </div>
+
+            <div class="wallet-cards">
+                <div class="wallet-card">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                        <div style="background: #00d4aa; width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">💰</div>
+                        <div class="wallet-title">Wallet</div>
+                    </div>
+                    <div class="wallet-desc">You can deposit this amount in OWealth and earn daily interests.</div>
+                    <div class="wallet-amount">₦20,050.66 </div>
+                </div>
+
+                <div class="wallet-card owealth">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                        <div style="background: rgba(255,255,255,0.2); width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">👑</div>
+                        <div class="wallet-title">OWealth</div>
+                    </div>
+                    <div class="wallet-desc">Your daily returns. You can withdraw at any time.</div>
+                    <div class="wallet-amount">₦0.90</div>
+                </div>
+
+                <div class="wallet-card" style="background: #404040;">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                        <div style="background: #00d4aa; width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">🎯</div>
+                        <div class="wallet-title">Targets</div>
+                    </div>
+                    <div class="wallet-desc">Save daily, weekly, or monthly towards your goal.</div>
+                </div>
+
+                <div class="wallet-card" style="background: #404040;">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                        <div style="background: #ef4444; width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">💳</div>
+                        <div class="wallet-title">SafeBox</div>
+                    </div>
+                    <div class="wallet-desc">Your daily, weekly or monthly automatic savings.</div>
+                </div>
+
+                <div class="wallet-card" style="background: #404040;">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                        <div style="background: #00d4aa; width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">🔒</div>
+                        <div class="wallet-title">Fixed</div>
+                    </div>
+                </div>
+
+                <div class="wallet-card" style="background: #404040;">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                        <div style="background: #f59e0b; width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">💰</div>
+                        <div class="wallet-title">Spend & Save</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cards Page -->
+    <div class="page" id="cards-page">
+        <div class="cards-header">
+            <h2>OPay Cards</h2>
+            <span>Q&A</span>
+        </div>
+
+        <div style="padding: 0 20px;">
+            <div style="position: absolute; top: 20px; right: 20px; background: #ef4444; color: white; padding: 4px 8px; border-radius: 12px; font-size: 12px;">20% OFF</div>
+            
+            <div class="card-tabs">
+                <button class="tab">Virtual Card</button>
+                <button class="tab active">Physical Card</button>
+            </div>
+
+            <div class="card-preview">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <div class="logo-icon">O</div>
+                        <span style="font-weight: bold; font-size: 18px;">Pay</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div style="color: #00d4aa;">💳</div>
+                        <div style="background: #ef4444; color: white; padding: 4px 8px; border-radius: 4px; font-size: 14px; font-weight: bold;">Verve</div>
+                        <div style="font-size: 12px;">DEBIT</div>
+                    </div>
+                </div>
+                
+                <div style="position: absolute; left: 20px; top: 60px; width: 30px; height: 20px; background: #f59e0b; border-radius: 4px;"></div>
+                
+                <div style="position: absolute; bottom: 20px; left: 20px; right: 20px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-size: 12px; opacity: 0.8;">Virtual Card</div>
+                        </div>
+                        <div style="font-size: 12px; opacity: 0.8;">Verve</div>
+                    </div>
+                </div>
+                
+                <!-- Bridge and landscape design -->
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; height: 60px; background: linear-gradient(to top, #4ade80, transparent); display: flex; align-items: end; justify-content: center; gap: 20px;">
+                    <div style="width: 60px; height: 30px; border: 2px solid rgba(255,255,255,0.3); border-bottom: none; border-radius: 15px 15px 0 0;"></div>
+                    <div style="width: 40px; height: 40px; border: 2px solid rgba(255,255,255,0.3); border-bottom: none; border-radius: 20px 20px 0 0;"></div>
+                    <div style="width: 80px; height: 25px; border: 2px solid rgba(255,255,255,0.3); border-bottom: none; border-radius: 40px 40px 0 0;"></div>
+                </div>
+            </div>
+
+            <div class="card-features">
+                <div class="feature">
+                    <div class="feature-icon" style="background: #404040;">🆓</div>
+                    <div class="feature-text">
+                        <div class="feature-title">Free Application and Usage</div>
+                        <div class="feature-desc"><span style="color: #00d4aa;">Free</span> application, <span style="color: #00d4aa;">Zero</span> maintenance</div>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon" style="background: #404040;">₦</div>
+                    <div class="feature-text">
+                        <div class="feature-title">Limited-time cashback</div>
+                        <div class="feature-desc">Win up to <span style="color: #00d4aa;">10% cashback on card transactions</span> before Oct 31, 2025</div>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon" style="background: #404040;">₦</div>
+                    <div class="feature-text">
+                        <div class="feature-title">Earn</div>
+                        <div class="feature-desc">Flexible Spending with <span style="color: #00d4aa;">15%</span> annual interest</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="terms-checkbox">
+                <input type="checkbox" id="terms" checked>
+                <label for="terms">Click the button below to accept <span style="color: #00d4aa;">Terms & Conditions</span></label>
+            </div>
+
+            <button class="get-card-btn">
+                <div style="position: absolute; top: -10px; right: 20px; background: #ef4444; color: white; padding: 4px 8px; border-radius: 12px; font-size: 10px;">20% OFF</div>
+                Get It Now
+            </button>
+        </div>
+    </div>
+
+    <!-- Me Page -->
+    <div class="page" id="me-page">
+        <div class="profile-header">
+            <div class="profile-avatar">🐭</div>
+            <div class="profile-name">Hi, Brazy</div>
+            <div class="tier-badge">Tier 3</div>
+        </div>
+
+        <!-- <div class="safety-tip">
+            <span>⚠️</span>
+            <div class="tip-content">
+                <div class="tip-title">2 Safety Tips</div>
+                <div>Make your account more secure.</div>
+            </div>
+            <button class="view-btn">View</button>
+        </div> -->
+
+        <div class="menu-section">
+            <a href="#" class="menu-item">
+                <div class="menu-icon">📋</div>
+                <div class="menu-content">
+                    <div class="menu-title">Transaction History</div>
+                </div>
+                <span class="menu-arrow">></span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <div class="menu-icon">🎯</div>
+                <div class="menu-content">
+                    <div class="menu-title">Account Limits</div>
+                    <div class="menu-subtitle">View your transaction limits</div>
+                </div>
+                <span class="menu-arrow">></span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <div class="menu-icon">💳</div>
+                <div class="menu-content">
+                    <div class="menu-title">Bank Card/Account</div>
+                    <div class="menu-subtitle">Add payment option</div>
+                </div>
+                <span class="menu-arrow">></span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <div class="menu-icon">💰</div>
+                <div class="menu-content">
+                    <div class="menu-title">Transfer to Me</div>
+                    <div class="menu-subtitle">Receive payment for your business</div>
+                </div>
+                <span class="menu-arrow">></span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <div class="menu-icon">💼</div>
+                <div class="menu-content">
+                    <div class="menu-title">My BizPayment</div>
+                    <div class="menu-subtitle">Receive payment to business</div>
+                </div>
+                <span class="menu-arrow">></span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <div class="menu-icon">🛡️</div>
+                <div class="menu-content">
+                    <div class="menu-title">Security Center</div>
+                    <div class="menu-subtitle">Protect your funds</div>
+                </div>
+                <span class="menu-arrow">></span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <div class="menu-icon">🎧</div>
+                <div class="menu-content">
+                    <div class="menu-title">Customer Service Center</div>
+                </div>
+                <span class="menu-arrow">></span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <div class="menu-icon">📨</div>
+                <div class="menu-content">
+                    <div class="menu-title">Invitation</div>
+                </div>
+                <span class="menu-arrow">></span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-nav">
+        <a href="#" class="nav-item" data-page="home">
+            <div class="nav-icon">⭕</div>
+            <span>Home</span>
+        </a>
+        <a href="#" class="nav-item" data-page="rewards">
+            <div class="nav-icon">💎</div>
+            <span>Rewards</span>
+        </a>
+        <a href="#" class="nav-item" data-page="finance">
+            <div class="nav-icon">📈</div>
+            <span>Finance</span>
+        </a>
+        <a href="#" class="nav-item" data-page="cards">
+            <div class="nav-icon">💳</div>
+            <span>Cards</span>
+        </a>
+        <a href="#" class="nav-item" data-page="me">
+            <div class="nav-icon" style="position: relative;">
+                😊
+                <div class="notification-dot"></div>
+            </div>
+            <span>Me</span>
+        </a>
+    </div>
+
+    <script src="/opay-clone.js"></script>
+</body>
+</html>
